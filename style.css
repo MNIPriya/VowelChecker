@@ -1,0 +1,60 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(201, 250, 233);
+}
+.container{
+    background-color: rgb(220, 253, 245) ;
+    background-origin: blur(10px);
+    box-shadow: 0px 0px 20px rgb(91, 159, 142);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container:hover{
+    box-shadow: 0px 0px 20px rgb(11, 69, 55);
+}
+h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+
+}
+textarea{
+    width:500px;
+    height: 300px;
+    margin: 20px;
+    display: block;
+    font-size: 30px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    resize: none;
+}
+
+button{
+    padding: 8px 16px;
+    background-color:   rgb(91, 159, 142);
+    color: #ccc;
+    border: none;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+button:hover{
+    background-color:  rgb(17, 58, 48);
+}
+
+#Result{
+    font-size: 20px;
+    margin-top:20px;
+    color:#ccc;
+    font-weight: bold;   
+}
